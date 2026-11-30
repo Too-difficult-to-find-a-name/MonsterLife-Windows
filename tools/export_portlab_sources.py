@@ -161,7 +161,9 @@ Use the mouse to tap and drag, **Space** to shake, and **Esc** to go back. In So
 
 ## Download and play
 
-[Download the Windows x64 player](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/releases/latest/download/MonsterLife-Windows-x64.exe) and double-click it. On first launch, select the folder containing your matching APK and OBB files. If the files are beside the EXE, it imports them automatically. The launcher fetches and verifies Java, the graphics runtime and its Java libraries once (about 445 MiB). Later starts work offline. Java, Maven, Python and the Android emulator do not need to be installed to play.
+[Windows x64 player / 启动器（EXE）](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/releases/latest/download/MonsterLife-Windows-x64.exe) · [AGMOD third-party game files / 第三方修改版资源包（APK + 2 OBB，7z，147 MB）](https://agmod.org/APK/Monster_Life_v1.1.5-Mod%20APK%20OBB%20.7z)
+
+Double-click the EXE to start. On first launch, select the folder containing your matching APK and OBB files. If the files are beside the EXE, it imports them automatically. The launcher fetches and verifies Java, the graphics runtime and its Java libraries once (about 445 MiB). Later starts work offline. Java, Maven, Python and the Android emulator do not need to be installed to play.
 
 ### Put these four files in one folder / 把这四个文件放在同一层
 
