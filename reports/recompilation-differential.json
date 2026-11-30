@@ -1,0 +1,49 @@
+{
+  "functions": [
+    {
+      "name": "clamp",
+      "passed": 253,
+      "status": "passed",
+      "total": 253
+    },
+    {
+      "name": "hash",
+      "passed": 134,
+      "status": "passed",
+      "total": 134
+    },
+    {
+      "name": "evolution_flag",
+      "passed": 132,
+      "status": "passed",
+      "total": 132
+    },
+    {
+      "name": "xp",
+      "passed": 132,
+      "status": "passed",
+      "total": 132
+    },
+    {
+      "name": "adler",
+      "status": "unsupported"
+    },
+    {
+      "name": "cooldown",
+      "status": "unsupported"
+    },
+    {
+      "name": "float_clamp",
+      "status": "unsupported"
+    },
+    {
+      "name": "external_call",
+      "status": "unsupported"
+    }
+  ],
+  "kind": "static_differential_summary",
+  "passed_functions": 4,
+  "sample_sha256": "c7334f205a3bdf019e72e1e5877819c242cc979677af01bd359b8bc5544ee297",
+  "seed": 20261130,
+  "total_passed_cases": 651
+}

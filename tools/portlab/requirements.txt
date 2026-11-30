@@ -1,0 +1,9 @@
+capstone==5.0.7
+future==1.0.0
+llvmlite==0.50.0
+pyelftools==0.32
+pyparsing==3.3.2
+unicorn==2.1.4
+setuptools==84.2.1
+wheel==0.48.0
+packaging==26.4

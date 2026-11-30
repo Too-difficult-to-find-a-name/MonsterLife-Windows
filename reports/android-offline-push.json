@@ -1,0 +1,44 @@
+{
+  "original_payload": {
+    "all_unchanged": true,
+    "checked": 3,
+    "passed": 3
+  },
+  "reference_library_matches_original": false,
+  "reference_run_count": 2,
+  "runs": [
+    {
+      "alarm_request_count": 0,
+      "callback_count": 5,
+      "dns_failure_count": 5,
+      "initial_next_backoff_is_40000": true,
+      "native_callback_return_count": 5,
+      "offline_before_after_verified": true,
+      "other_request_callback_count": 8,
+      "queued_acknowledgement_count": 2,
+      "retry_broadcast_count": 3,
+      "retryable_failure_count": 5,
+      "synchronous_return_count": 2,
+      "unlimited_retries_observed": true
+    },
+    {
+      "alarm_request_count": 4,
+      "callback_count": 4,
+      "dns_failure_count": 4,
+      "initial_next_backoff_is_40000": true,
+      "native_callback_return_count": 4,
+      "offline_before_after_verified": true,
+      "other_request_callback_count": 8,
+      "queued_acknowledgement_count": 2,
+      "retry_broadcast_count": 2,
+      "retryable_failure_count": 4,
+      "synchronous_return_count": 2,
+      "unlimited_retries_observed": true
+    }
+  ],
+  "source_avd": {
+    "all_unchanged": true,
+    "checked": 3,
+    "passed": 3
+  }
+}

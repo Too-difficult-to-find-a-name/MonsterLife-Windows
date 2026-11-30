@@ -1,0 +1,7 @@
+{
+  "byte_identical_outputs": 5,
+  "checks": 13,
+  "kind": "native_audit_validation_summary",
+  "passed": 13,
+  "repeated_outputs": 5
+}

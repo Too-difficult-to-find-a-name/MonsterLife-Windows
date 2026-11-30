@@ -1,0 +1,14 @@
+{
+  "bound_imports": 332,
+  "first_game_frame": true,
+  "game_startup_returned": false,
+  "gles_draw_calls": 1501,
+  "initialization_returned": true,
+  "initializers_returned": 680,
+  "jni_onload_returned": true,
+  "kind": "native_startup_summary",
+  "library_unchanged": true,
+  "original_packages_unchanged": true,
+  "tests_passed": 57,
+  "verified_relocations": 49964
+}

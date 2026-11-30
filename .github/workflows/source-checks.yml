@@ -1,0 +1,26 @@
+name: Source checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the tracked source archive
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'source.zip'
+          $source = Join-Path $env:RUNNER_TEMP 'source'
+          git archive --format=zip -o $archive HEAD
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Expand-Archive -LiteralPath $archive -DestinationPath $source
+          python tools/export_portlab_sources.py --verify-candidate $source
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          python tools/export_portlab_sources.py --self-test
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compile the host and run game-independent tests
+        run: mvn -B -f native-host/pom.xml "-Dtest=GameInputTest,LocalRanchRosterTest,LocalRanchSpeciesTest" test

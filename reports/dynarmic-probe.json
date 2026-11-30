@@ -1,0 +1,8 @@
+{
+  "differential_passed": 36,
+  "kind": "dynamic_differential_summary",
+  "passed": 36,
+  "reference_mismatch_count": 1,
+  "sample_sha256": "c7334f205a3bdf019e72e1e5877819c242cc979677af01bd359b8bc5544ee297",
+  "total": 36
+}

@@ -1,0 +1,31 @@
+{
+  "async_counts": {
+    "callbacks_delivered": 2,
+    "cancelled": 0,
+    "completed": 2,
+    "pending_events": 0,
+    "pending_jobs": 0,
+    "submitted": 2,
+    "timeouts": 0
+  },
+  "audio_accepted_bytes": 34560,
+  "audio_track_count": 1,
+  "audio_write_calls": 9,
+  "compatibility_repair_window_bytes": 12,
+  "credentials_created_count": 0,
+  "dns_failure_count": 2,
+  "first_game_frame": true,
+  "generic_io_failure_count": 0,
+  "library_unchanged_confirmed": true,
+  "library_unchanged_result_available": true,
+  "native_render_returns": 11,
+  "original_draw_calls": 14,
+  "original_guest_callbacks_returned": 2,
+  "original_library_profile": false,
+  "original_packages_unchanged": true,
+  "push_failure_count": 2,
+  "retryable_push_failure_count": 2,
+  "test_failures": 0,
+  "tests": 53,
+  "worker_summary_present": true
+}

@@ -1,0 +1,799 @@
+{
+  "excluded_from_allowlisted_directories_count": 3,
+  "files": [
+    {
+      "bytes": 14,
+      "path": ".gitattributes",
+      "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
+    },
+    {
+      "bytes": 1033,
+      "path": ".github/workflows/source-checks.yml",
+      "sha256": "493d617acbd9393b34f90a770edf6476df4e01577ce697b60c707308bb1c5dd9"
+    },
+    {
+      "bytes": 175,
+      "path": ".gitignore",
+      "sha256": "2415a75e3c07b661e40a9f5fb27a89474946280d9ff25dad64813d94c2daba9d"
+    },
+    {
+      "bytes": 3592,
+      "path": "README.md",
+      "sha256": "7959196b8bf3f92e179798d54d3a7250ca18f6e269a54b7ec05a53ac60f2e471"
+    },
+    {
+      "bytes": 335,
+      "path": "Start Monster Life Test.cmd",
+      "sha256": "5f57b197a4574ed0a97318506c29d90bba6065c5ca21e8ae0b092a536573fb1c"
+    },
+    {
+      "bytes": 6379,
+      "path": "docs/ANDROID_OFFLINE_REFERENCE.md",
+      "sha256": "5c04479e065d10581bd73318cbc7fd69b095926bf85b4bc5565f265858d28123"
+    },
+    {
+      "bytes": 7260,
+      "path": "docs/ASYNC_RUNTIME.md",
+      "sha256": "b604199bda1979c1de1c73ac10b6e27a9a22bc57a23b0256af1205df1eec1733"
+    },
+    {
+      "bytes": 3735,
+      "path": "docs/AUDIO_HOST.md",
+      "sha256": "76489426fb449abdf67cbee27d56f15fb80d5edbf62239431f97b1f2c19b973e"
+    },
+    {
+      "bytes": 9526,
+      "path": "docs/COMPATIBILITY_MATRIX.md",
+      "sha256": "68dad7d811828bc140e454b741d9a417d79278974edb98b78467b6fc60a2cbe1"
+    },
+    {
+      "bytes": 6282,
+      "path": "docs/COMPAT_RUNTIME.md",
+      "sha256": "2cd14073b2ebbfc8ad523a90f50904f457944fceda04199e09484e07d323c591"
+    },
+    {
+      "bytes": 8756,
+      "path": "docs/ELF_RUNTIME.md",
+      "sha256": "3f78f679706d333ea6572b58f9eb913974f13cf9c0c65ba584b99d1818131366"
+    },
+    {
+      "bytes": 5194,
+      "path": "docs/GHIDRA_BACKEND.md",
+      "sha256": "6597cb020e26afa5297298efc1dcb250c25b1db7335e879bd365839b90a9a48b"
+    },
+    {
+      "bytes": 10302,
+      "path": "docs/GRAPHICS_HOST.md",
+      "sha256": "e337bb14a1e871eccb3faa291fd38454a41a3ee843f272fca5ffe712e178406d"
+    },
+    {
+      "bytes": 6559,
+      "path": "docs/GUEST_THREADS.md",
+      "sha256": "0c5db305e5bd6ec33b43759b82d0a8ac537482eac587db2248e97730fe2ed3ab"
+    },
+    {
+      "bytes": 6461,
+      "path": "docs/JNI_EXTENSIONS.md",
+      "sha256": "e963bf4f92de67e246b89021a1906c886132279e9b1e14cab9c2f8ff128c876b"
+    },
+    {
+      "bytes": 12074,
+      "path": "docs/JNI_STARTUP.md",
+      "sha256": "8257609b55674af45df0ed3c38b8c45a975fb8be5b074fb3d20f10a177705cfb"
+    },
+    {
+      "bytes": 8193,
+      "path": "docs/KNOWN_ISSUES.md",
+      "sha256": "fdf90f0c7a3033037eb65307e822208b0741ae4cc441ce2807d2ebf2512d9598"
+    },
+    {
+      "bytes": 6148,
+      "path": "docs/NATIVE_ABI_COMPAT.md",
+      "sha256": "f475943d6f74a556d51d7d9bd117dd6153eca00a3b4eddc6dbbe6fe487afe48b"
+    },
+    {
+      "bytes": 11239,
+      "path": "docs/NATIVE_STARTUP.md",
+      "sha256": "a75a5aeb144780190f3da6959936a52a3c14edcad2fdbc97279a27d87461b826"
+    },
+    {
+      "bytes": 6216,
+      "path": "docs/NEXT_ACTION.md",
+      "sha256": "f67e8962fac4f05389acba8e9c2a32649178830c11d9d29c639983cc5c75ae99"
+    },
+    {
+      "bytes": 5636,
+      "path": "docs/OPEN_SOURCE_BOUNDARY.md",
+      "sha256": "0165f74aa8b7238443f315fb8312c03ef23adfa29e8eb14e28490ad4d33310c5"
+    },
+    {
+      "bytes": 7081,
+      "path": "docs/PORTLAB.md",
+      "sha256": "bbdb1176a8dc269951e09f25edcb43e7da6d8c5773d4728e534cde862c11e9f7"
+    },
+    {
+      "bytes": 3372,
+      "path": "docs/PORT_DECISION.md",
+      "sha256": "5040d620af46ee6aa036c9c6acc24c3d9640e339ae77c2c8019915653bd1b3ef"
+    },
+    {
+      "bytes": 17749,
+      "path": "docs/PROJECT_STATUS.md",
+      "sha256": "6b3876f90111563e278e90855aa9b4a014bd68b33a8783367296b6307d03bf24"
+    },
+    {
+      "bytes": 8763,
+      "path": "docs/PUSH_ASYNC_CONTRACT.md",
+      "sha256": "fbb502291794f675cbbd99ec6d630aacf5b9f1b6de1b342b1c73c5eca3fa9596"
+    },
+    {
+      "bytes": 3697,
+      "path": "docs/SIGNAL_MASK.md",
+      "sha256": "41639f034023c3708dd4291a8a93219be33a4f6a3b14883de3b4facfa9cf7522"
+    },
+    {
+      "bytes": 1896,
+      "path": "docs/THIRD_PARTY.md",
+      "sha256": "97e14a074fa40448110cd16cea376d18298926563a8e51b5b0c8159e51f210f7"
+    },
+    {
+      "bytes": 11675,
+      "path": "docs/TRANSLATOR_SURVEY.md",
+      "sha256": "8ca190635c47bcb285a3269b750471bf28708f3034fd4aec2185ee4468ec93a9"
+    },
+    {
+      "bytes": 365,
+      "path": "native-host/fixtures/dep.c",
+      "sha256": "fa297180d6009d4f73352eb5e7f6477bb62f55363aaa1faa87414a3619d52455"
+    },
+    {
+      "bytes": 3311,
+      "path": "native-host/fixtures/jni-nonvirtual.c",
+      "sha256": "055391693426fecfc53d73a2d8dd04a8c87a9220bc0630f165fca6831fba1901"
+    },
+    {
+      "bytes": 987,
+      "path": "native-host/fixtures/main.c",
+      "sha256": "82e124d0ab487387890a41c59faf82542e7fb19c7a45c0889599b16f9ab65639"
+    },
+    {
+      "bytes": 9126,
+      "path": "native-host/fixtures/runtime.c",
+      "sha256": "5d3a5aef97c2bbc2521a15901502ced1ea9852b6890f078c516b1f2513b12dfd"
+    },
+    {
+      "bytes": 1144,
+      "path": "native-host/fixtures/thread-pump.S",
+      "sha256": "b65f4b6513f0b3545fd8dfbbc01285a2c637088fea387402cafa22780d1a6483"
+    },
+    {
+      "bytes": 1916,
+      "path": "native-host/pom.xml",
+      "sha256": "d210f6af26ff07eafd02734dbd7fb8c285305dda71c3af30c5c96af92dcc7b26"
+    },
+    {
+      "bytes": 5106,
+      "path": "native-host/src/main/java/com/github/unidbg/linux/android/dvm/NonvirtualIntExtension.java",
+      "sha256": "7c9d31e4e884eaf550289bdd3cedb2fb31c62d830449504b3925e1f7d47d085a"
+    },
+    {
+      "bytes": 11296,
+      "path": "native-host/src/main/java/com/github/unidbg/linux/android/dvm/ThreadLocalReferenceStore.java",
+      "sha256": "f7ab06e9a87df36f4cc94079020c6cc65e63dd3d4a7df8af16e1aa460c6621e1"
+    },
+    {
+      "bytes": 1117,
+      "path": "native-host/src/main/java/monsterlife/ArmAbi.java",
+      "sha256": "866b7936e349b4af9a3efc03ef3e2d2b366589acf88a4c82070c4aafee9369a5"
+    },
+    {
+      "bytes": 9856,
+      "path": "native-host/src/main/java/monsterlife/DesktopGameWindow.java",
+      "sha256": "5c7573d2bc9bf6a0ccd615d07a3d3727de39e733ee40f74a4ef5ad37e609dd56"
+    },
+    {
+      "bytes": 13815,
+      "path": "native-host/src/main/java/monsterlife/GameFiles.java",
+      "sha256": "ed444273565582c6e074507b3dbad4c8783df2c9507db6177c7d16af37d712f3"
+    },
+    {
+      "bytes": 8376,
+      "path": "native-host/src/main/java/monsterlife/GameInput.java",
+      "sha256": "ea2a508acb4ef43b924b5ec8c8bbc7703847a44c3fb654f5019ce56cc947a538"
+    },
+    {
+      "bytes": 33364,
+      "path": "native-host/src/main/java/monsterlife/GameJni.java",
+      "sha256": "fe092a9c4ec66fb54faf282a32e9c1e70f60ad1f9982513c9374f6830167c769"
+    },
+    {
+      "bytes": 8777,
+      "path": "native-host/src/main/java/monsterlife/GameStartup.java",
+      "sha256": "606085356c90f5d92fdb27ba1ee490bed170817d1fb6516b8aaf68cc2a544888"
+    },
+    {
+      "bytes": 17405,
+      "path": "native-host/src/main/java/monsterlife/GraphicsBridgeProbe.java",
+      "sha256": "5d3f8ba62cba29e864f54768d18f94363b711e120e2102f9a8d54d8d45956708"
+    },
+    {
+      "bytes": 12136,
+      "path": "native-host/src/main/java/monsterlife/GraphicsHost.java",
+      "sha256": "ff3ede9c1fe4839e07ae1b7a2111fda26e9aced232e785dc7dbb5a03c4383afa"
+    },
+    {
+      "bytes": 2478,
+      "path": "native-host/src/main/java/monsterlife/GuestBundle.java",
+      "sha256": "01f959106b8cb38e8e4b5ee56e9b1c960fd5385cbbc235da9199102afa825d6a"
+    },
+    {
+      "bytes": 993,
+      "path": "native-host/src/main/java/monsterlife/GuestCallbacks.java",
+      "sha256": "7d5eca466a56a658077be851f547f275baf23ad0aeb0fefad667d0b9bcca41a2"
+    },
+    {
+      "bytes": 8692,
+      "path": "native-host/src/main/java/monsterlife/GuestEventLoop.java",
+      "sha256": "840a48f7ffa551871102031cc22021406f4bcfbc98aa341cc23a5d9a5a4153d1"
+    },
+    {
+      "bytes": 25526,
+      "path": "native-host/src/main/java/monsterlife/GuestGlesModule.java",
+      "sha256": "c3e79d5170008904b687d9462de1a39f22ec57bf52131558b30b5d4913d4734d"
+    },
+    {
+      "bytes": 1511,
+      "path": "native-host/src/main/java/monsterlife/GuestInputScript.java",
+      "sha256": "b6256d12a95ecaaf3711f42e4473cba77f79c19a8f43ed26f38b139ee9e16a02"
+    },
+    {
+      "bytes": 627,
+      "path": "native-host/src/main/java/monsterlife/GuestIntent.java",
+      "sha256": "391f3f37cd945bfcdd91f870f1c8f9ad94e3205476c77644b518bda4def0e12d"
+    },
+    {
+      "bytes": 1356,
+      "path": "native-host/src/main/java/monsterlife/GuestNetworkPolicy.java",
+      "sha256": "67b9dc2b551de91c045a8b2564f7697ee034e4f5ba8215783d9e6d84c599f584"
+    },
+    {
+      "bytes": 6049,
+      "path": "native-host/src/main/java/monsterlife/GuestOfflineSockets.java",
+      "sha256": "7e7a91adafd8cbc8c29f12c9334e50f1567b98276eec92299acc8fac658d5c58"
+    },
+    {
+      "bytes": 2182,
+      "path": "native-host/src/main/java/monsterlife/GuestThreadPriorities.java",
+      "sha256": "7597462f4ed45af0fde1941c747e510d27670fa309f2602b121eff53ab909d46"
+    },
+    {
+      "bytes": 4137,
+      "path": "native-host/src/main/java/monsterlife/GuestThreadPump.java",
+      "sha256": "e606060c76682388c67bc5134ffa331393dc2a96230e4baa15c73e2e0a5914ff"
+    },
+    {
+      "bytes": 3135,
+      "path": "native-host/src/main/java/monsterlife/HostAudioProbe.java",
+      "sha256": "a07cf17c428965fad349769c255d2f3b59702195935ff76b1768ee9ed777e674"
+    },
+    {
+      "bytes": 8134,
+      "path": "native-host/src/main/java/monsterlife/HostAudioTrack.java",
+      "sha256": "1acf8ca91ac22210fcc6d712bbbb21a743765a1864de91851baf322f56533b4e"
+    },
+    {
+      "bytes": 5653,
+      "path": "native-host/src/main/java/monsterlife/HostNotifications.java",
+      "sha256": "dc3bce08bf2787eb726e10384fb342e66b40fcd582b8de5f7704a89a08ea8276"
+    },
+    {
+      "bytes": 844,
+      "path": "native-host/src/main/java/monsterlife/JniExtensions.java",
+      "sha256": "0e1cce8e39e546edc5027ab80260e55f04a37319be8dccf5e57551853a921d73"
+    },
+    {
+      "bytes": 2667,
+      "path": "native-host/src/main/java/monsterlife/LibraryInputs.java",
+      "sha256": "177a1178aaa3529a2a63e61769efb5faa0d1fa7c72cc38650efda4e6c836334a"
+    },
+    {
+      "bytes": 5561,
+      "path": "native-host/src/main/java/monsterlife/LocalGameShare.java",
+      "sha256": "357d277e72a9b9ab32979e0640bfbe72ce50982b453e9e2a490782020d0e6ef8"
+    },
+    {
+      "bytes": 9223,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchFriend.java",
+      "sha256": "908b21f15f847d8a3a5a2ccbcd4c384a64522fbcbb0406316a279dd7668369c6"
+    },
+    {
+      "bytes": 3718,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchGift.java",
+      "sha256": "1098f293fe7f1f3baf14822a1e7566c31317b360692064fb7f74a890b323e54d"
+    },
+    {
+      "bytes": 5591,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchLike.java",
+      "sha256": "8f31bb7481723924e3fa99eab88b48aad48d1dd0c863d72b64ebc90a65dc8cea"
+    },
+    {
+      "bytes": 3562,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchRoster.java",
+      "sha256": "386e6ee11225444f8999c0a6f3e62a6a12dcbf9b6a207897b39bafdbeaf1ee56"
+    },
+    {
+      "bytes": 1361,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchSession.java",
+      "sha256": "1a461119da867928968be6d1ca4c0ed255fdda3fd4149cea51cc57480aaf6be9"
+    },
+    {
+      "bytes": 7785,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchSpecies.java",
+      "sha256": "61f05759c462ebf8f054fb83ccf260805c995c47a78d830a4d55cb0e577839c8"
+    },
+    {
+      "bytes": 12251,
+      "path": "native-host/src/main/java/monsterlife/LocalRanchVisit.java",
+      "sha256": "1d151bd250bab064b34efe9ce25abac30fa6a6f143407ada5fea6145466f4fa3"
+    },
+    {
+      "bytes": 8292,
+      "path": "native-host/src/main/java/monsterlife/LocalRandomVisit.java",
+      "sha256": "df328f1ac156aad1e8ddc68e2a7840b60078bc88ed5668b902510e267ce74115"
+    },
+    {
+      "bytes": 2035,
+      "path": "native-host/src/main/java/monsterlife/LocalShareAlbum.java",
+      "sha256": "17396bbc42797c676f10f19b68a9b683cb788fa4ff3d2a92f99c0629fd591349"
+    },
+    {
+      "bytes": 4343,
+      "path": "native-host/src/main/java/monsterlife/LocalShareProgress.java",
+      "sha256": "a002d58ae7596e31805226a27ad1f6d051739a59298616e3ed51ba89f8c45127"
+    },
+    {
+      "bytes": 5657,
+      "path": "native-host/src/main/java/monsterlife/LocalWelcomeClaim.java",
+      "sha256": "d42849b4c20bcae1bcd971f6068607c58e72415a31b704c830999fe242b63153"
+    },
+    {
+      "bytes": 5360,
+      "path": "native-host/src/main/java/monsterlife/LocalWelcomeWallet.java",
+      "sha256": "6988b6eb33a90393b4f3cc6bb510b5bc30501cd3a8ec03e34920a2d1b98605e1"
+    },
+    {
+      "bytes": 21475,
+      "path": "native-host/src/main/java/monsterlife/NativeHost.java",
+      "sha256": "cdf0189c88849ed92705835fbf7695d982ea6b03e4d662807067f67ca5d11135"
+    },
+    {
+      "bytes": 2098,
+      "path": "native-host/src/main/java/monsterlife/OfflineInAppBilling.java",
+      "sha256": "34d43b73d6387036017f332f6160e5c8004108ca42bd4e0b908a0c6ccbedd377"
+    },
+    {
+      "bytes": 1088,
+      "path": "native-host/src/main/java/monsterlife/OfflineNameResolver.java",
+      "sha256": "b487bef46cc7e57a25ff975affbe0979e1bb0de63b4ee55b33ecea7fb44fca5f"
+    },
+    {
+      "bytes": 1566,
+      "path": "native-host/src/main/java/monsterlife/PerformanceSampler.java",
+      "sha256": "ecd3bdda4040647dbaaf11502a12f7531a95b83e499a9ab89e117d2376138798"
+    },
+    {
+      "bytes": 8043,
+      "path": "native-host/src/main/java/monsterlife/PushNotificationService.java",
+      "sha256": "7671831252c922b303dd576438fdea0953bfa686daf8e3626aea1e2219718864"
+    },
+    {
+      "bytes": 2809,
+      "path": "native-host/src/main/java/monsterlife/ReadOnlyArchive.java",
+      "sha256": "0b9c53cfb070bb2faf939b3d6adc3bb8bbd729b44563a8490c2bb01cb3164052"
+    },
+    {
+      "bytes": 7609,
+      "path": "native-host/src/main/java/monsterlife/RelocationAudit.java",
+      "sha256": "a9af9aa93a9729a7813442f604479969a86350627461662d8dab64517c139fc2"
+    },
+    {
+      "bytes": 3455,
+      "path": "native-host/src/main/java/monsterlife/SocialGoalPrices.java",
+      "sha256": "23b34d05a97d27e84feeebbde7f925aca213028815d314146d2b09e3388b7e76"
+    },
+    {
+      "bytes": 6798,
+      "path": "native-host/src/main/java/monsterlife/StartupTrace.java",
+      "sha256": "ecfd52c113ee8a6150fc241be47027fd91fe3b04cf741ee2e57b65afb09cd03a"
+    },
+    {
+      "bytes": 785,
+      "path": "native-host/src/main/java/monsterlife/StrictAndroidEmulator.java",
+      "sha256": "6e0499bd7d540f9be1d7503920b3b298be85be42c1f6ae070f4db6c91c281b96"
+    },
+    {
+      "bytes": 2344,
+      "path": "native-host/src/main/java/monsterlife/StrictDynarmicFactory.java",
+      "sha256": "5797b9ba18cd60ec100b68a2fb597cfd99da4c4c686def6efc7e5453e5e3362a"
+    },
+    {
+      "bytes": 19407,
+      "path": "native-host/src/main/java/monsterlife/StrictSyscalls.java",
+      "sha256": "3e546ee7da7cc78cd4b0ad4ec0c8e0ce68c0b9a1aab6d86bfe0695d0064079b5"
+    },
+    {
+      "bytes": 644,
+      "path": "native-host/src/main/java/monsterlife/WelcomeLetter.java",
+      "sha256": "c5d703a78c04648e124fcbc20d64d39d990b8565186ee6e691707050f0f28ddb"
+    },
+    {
+      "bytes": 6000,
+      "path": "native-host/src/test/java/monsterlife/CompatRuntimeTest.java",
+      "sha256": "f3d05670b93e1f80759155703268045f1ca98d8e929fa8f35422cfcf0c86aa5a"
+    },
+    {
+      "bytes": 1441,
+      "path": "native-host/src/test/java/monsterlife/DesktopFramebufferTest.java",
+      "sha256": "05f78aed30390020c29f232396c6cbfcec529c43e3576c2479b939c253ec7633"
+    },
+    {
+      "bytes": 7077,
+      "path": "native-host/src/test/java/monsterlife/ElfRuntimeTest.java",
+      "sha256": "930f588778325b2d1c5e6c1beaab85f8d35cc4b3ecd9f2050f283d048a368bfc"
+    },
+    {
+      "bytes": 4189,
+      "path": "native-host/src/test/java/monsterlife/GameInputTest.java",
+      "sha256": "600518900290b3e825d772a6aadf7cfff97b0326862d0f64e9cfd1ba11246b62"
+    },
+    {
+      "bytes": 5565,
+      "path": "native-host/src/test/java/monsterlife/GameJniTest.java",
+      "sha256": "a60bc9e94a8c8c1af1a8e9225bd07514a198d953447ebe6d5351d7587a29a7ad"
+    },
+    {
+      "bytes": 421,
+      "path": "native-host/src/test/java/monsterlife/GuestBundleTest.java",
+      "sha256": "fbc9623f69ddf691d6486fe2b28711377b5bc7a281ddb015801b5b41579a4f33"
+    },
+    {
+      "bytes": 2379,
+      "path": "native-host/src/test/java/monsterlife/GuestCallbacksTest.java",
+      "sha256": "017afe1c405a1dc1b899b53c607da5113dafeed105241cd3f63073da08dd6a2c"
+    },
+    {
+      "bytes": 4508,
+      "path": "native-host/src/test/java/monsterlife/GuestEventLoopTest.java",
+      "sha256": "c8d8d8d8a3afe8c787e85b2be592f153500118c7a30ec4b42fc238a7dabc8068"
+    },
+    {
+      "bytes": 828,
+      "path": "native-host/src/test/java/monsterlife/GuestInputScriptTest.java",
+      "sha256": "964b9f372b93c12e284c39209612727753da2fa99306cf2d6a2027d2e67f3390"
+    },
+    {
+      "bytes": 456,
+      "path": "native-host/src/test/java/monsterlife/GuestIntentTest.java",
+      "sha256": "db18b116250baeb066bc048e3ba5a647dee699802e50641e9b9ef69ca333b775"
+    },
+    {
+      "bytes": 981,
+      "path": "native-host/src/test/java/monsterlife/GuestThreadPrioritiesTest.java",
+      "sha256": "e31029783f11453ee07de87d7fec6036f9e600bba4b10ee256aecb07090fa7b7"
+    },
+    {
+      "bytes": 6784,
+      "path": "native-host/src/test/java/monsterlife/GuestThreadPumpTest.java",
+      "sha256": "97ab6065e03116c9d024f8a2989aa2ac760487263c344625de4f714514592fca"
+    },
+    {
+      "bytes": 2938,
+      "path": "native-host/src/test/java/monsterlife/HostNotificationsTest.java",
+      "sha256": "c98e4dbc0381c55983acad7f0bb835d9e0fabcadb81212bafb15203fc8dc430e"
+    },
+    {
+      "bytes": 3071,
+      "path": "native-host/src/test/java/monsterlife/JniExtensionsTest.java",
+      "sha256": "665bd0055c6d7764c6321acbe0882fca7d649967dc4615c030389c5f59950abf"
+    },
+    {
+      "bytes": 3445,
+      "path": "native-host/src/test/java/monsterlife/JniLocalReferencesTest.java",
+      "sha256": "5c2ac382c29bde665219306924971b92495f9a9528c2614eaa11b77045dabb25"
+    },
+    {
+      "bytes": 2670,
+      "path": "native-host/src/test/java/monsterlife/LibraryInputsTest.java",
+      "sha256": "eeaf2aaf24595246ad9110f5846c7448dbaa125569f62c8851450c6178af516d"
+    },
+    {
+      "bytes": 1594,
+      "path": "native-host/src/test/java/monsterlife/LocalRanchGiftTest.java",
+      "sha256": "2efd0440f6cca813b4fbf147b79425d254a4e1c5dab5c13d084d058f6098eaff"
+    },
+    {
+      "bytes": 849,
+      "path": "native-host/src/test/java/monsterlife/LocalRanchLikeTest.java",
+      "sha256": "33cc35ffebdf6080e58e62063d0bd82ab34b9a2c74393b282d2802f69dacc494"
+    },
+    {
+      "bytes": 2528,
+      "path": "native-host/src/test/java/monsterlife/LocalRanchRosterTest.java",
+      "sha256": "3d8648ea5cb76e18d02b3dad85ffc898c06e6d1d1a2462b889a48c02af0c746b"
+    },
+    {
+      "bytes": 2795,
+      "path": "native-host/src/test/java/monsterlife/LocalRanchSpeciesTest.java",
+      "sha256": "5996ac4592283d81143f5a91905b51658b6070ebd2bcdf74ed5c40ecdb3053a9"
+    },
+    {
+      "bytes": 2160,
+      "path": "native-host/src/test/java/monsterlife/LocalRanchVisitTest.java",
+      "sha256": "96f4b48645ebf0e07564e23041a1a244dbccc3edcb82de6fa584edb7a31740ea"
+    },
+    {
+      "bytes": 540,
+      "path": "native-host/src/test/java/monsterlife/LocalRandomVisitTest.java",
+      "sha256": "7bf5b6edc8a276eab46551d7c419a21e0c1c7043df6b0ec17d10d4b46d4e2355"
+    },
+    {
+      "bytes": 1811,
+      "path": "native-host/src/test/java/monsterlife/LocalShareAlbumTest.java",
+      "sha256": "9a04da24989d52bcf26dcc248ad9ac739676985505544e05d4cedcd47452b298"
+    },
+    {
+      "bytes": 1080,
+      "path": "native-host/src/test/java/monsterlife/LocalShareProgressTest.java",
+      "sha256": "69e1543713c85e1aa174eaa226326a1ea43191c5de2fd1f19736782f8a414f5b"
+    },
+    {
+      "bytes": 3703,
+      "path": "native-host/src/test/java/monsterlife/LocalWelcomeClaimTest.java",
+      "sha256": "84acfeca1affcca8b2b1d62434e2bfa107b30fe2801781fe52cb28371a34e03a"
+    },
+    {
+      "bytes": 1150,
+      "path": "native-host/src/test/java/monsterlife/MemoryFaultProbe.java",
+      "sha256": "d7dcfcd1ad162af7437d8276ad40453049bd41923ac9c02b78f485fb3d7e2d8e"
+    },
+    {
+      "bytes": 2032,
+      "path": "native-host/src/test/java/monsterlife/OfflineInAppBillingTest.java",
+      "sha256": "ed67c76b3fb47de14212c0aa93b6195fa59b0c1346809a4a524c3b7bb5e110f7"
+    },
+    {
+      "bytes": 849,
+      "path": "native-host/src/test/java/monsterlife/PerformanceSamplerTest.java",
+      "sha256": "0b0f7443a5e7335fdb4a9716885779d8a2b295cd9bb70dc59c27211967fd316d"
+    },
+    {
+      "bytes": 7083,
+      "path": "native-host/src/test/java/monsterlife/PushNotificationServiceTest.java",
+      "sha256": "ed49e8dab8c7798c16e50d03fae598da9c2580f14da3b6aeb9f2ddde4d66b905"
+    },
+    {
+      "bytes": 1916,
+      "path": "native-host/src/test/java/monsterlife/ShareNoticeTest.java",
+      "sha256": "58540da3a7111048c19b1a0ccd080ad978d1094ffccc9e5059a90184c4e68ca3"
+    },
+    {
+      "bytes": 5879,
+      "path": "native-host/src/test/java/monsterlife/SignalMaskTest.java",
+      "sha256": "4823fe3a29deacb9cd429c756db91dda087284a3e8ea0b2af97d8dccbc53534a"
+    },
+    {
+      "bytes": 2095,
+      "path": "native-host/src/test/java/monsterlife/SocialGoalPricesTest.java",
+      "sha256": "e7d25bd29496544e84c8fe1b7b5efd73d076a0e9832dcdba50c1fd57f4a210b5"
+    },
+    {
+      "bytes": 9171,
+      "path": "native-host/src/test/java/monsterlife/StatFsTest.java",
+      "sha256": "d4c93cc5ed4a628010f60db468e1294c4ba5ac4f2754a35cff82fa0ef80c069a"
+    },
+    {
+      "bytes": 3277,
+      "path": "native-host/src/test/java/monsterlife/StrictTraceTest.java",
+      "sha256": "5041b2fdcb1730f518a106d0759365c9971eb1235a0efa2808cf620a3641e0dc"
+    },
+    {
+      "bytes": 1194,
+      "path": "reports/android-offline-push.json",
+      "sha256": "417dbfc8d56ffdf1fb45f52d9a02b5d0a32e4bec4124088bba0ad029f5d1e99b"
+    },
+    {
+      "bytes": 831,
+      "path": "reports/async-startup.json",
+      "sha256": "712349a0f17570c7248d63ab8f95836c7b897685722892de9a3fb2150f10e237"
+    },
+    {
+      "bytes": 225,
+      "path": "reports/dynarmic-probe.json",
+      "sha256": "6393ccc0b5610c93c7d4c44dd43beac5abc5416c6be9a9eb7dfbaaf5ccc19670"
+    },
+    {
+      "bytes": 443,
+      "path": "reports/native-abi.json",
+      "sha256": "683b16ea98bfffb31aa0be1efe4fee8f2ab5264aa312c5b60fd008ecb32c27d6"
+    },
+    {
+      "bytes": 136,
+      "path": "reports/native-audit-validation.json",
+      "sha256": "89ae6aebc36fffba4272fb3c1a502cdb5bc7a9822ec88123b08e3da0fe162e08"
+    },
+    {
+      "bytes": 373,
+      "path": "reports/native-startup.json",
+      "sha256": "985737c8f75d7698590cc002f04af74bc4b905148d6689f0dc377246149ea54e"
+    },
+    {
+      "bytes": 920,
+      "path": "reports/recompilation-differential.json",
+      "sha256": "35e65916b2272c97190ad9056b817beb6b29d81409fbdf9679db29ea2d160175"
+    },
+    {
+      "bytes": 2988,
+      "path": "scripts/ghidra-analyze.ps1",
+      "sha256": "5c367c364f454cdf4b23b93200ae5269125c25a4fc555b17f016fab97f210caa"
+    },
+    {
+      "bytes": 1748,
+      "path": "scripts/ghidra-setup.ps1",
+      "sha256": "18b5d4bc52b59542db7e46e7319b02b0811135724a351e3ab5d8be45b80175de"
+    },
+    {
+      "bytes": 9541,
+      "path": "scripts/run-native-host.ps1",
+      "sha256": "93719ee3dd4043259cc1ca8c884ed8d809aca9c0f4b49cb6ea105d0503e2595d"
+    },
+    {
+      "bytes": 456,
+      "path": "scripts/setup-portlab.ps1",
+      "sha256": "94811ebde3ed1ef8e0734bb9551c3922b906d375a48f935d3b69520a20c4a35d"
+    },
+    {
+      "bytes": 862,
+      "path": "scripts/test-audio-host.ps1",
+      "sha256": "09a843dbbbfc2f60ea1c7fc72a9cc3e2bc610d990c935f0f76b73e7274cfe408"
+    },
+    {
+      "bytes": 2207,
+      "path": "scripts/test-graphics-host.ps1",
+      "sha256": "67619d593562f4e20f4fe31352174ff91fd4ec7bca5c4b5e96aeca6719ee1c5b"
+    },
+    {
+      "bytes": 1747,
+      "path": "scripts/test-portlab.ps1",
+      "sha256": "3435321b672e62029a831ba27de0e6cf9a35707ea25184742a70c40568866262"
+    },
+    {
+      "bytes": 1758,
+      "path": "tests/test_portlab_guards.py",
+      "sha256": "28af1da7162a464f89dd5bd28d6887003f078d8c7ae34791c13085b30cf1bb4c"
+    },
+    {
+      "bytes": 4069,
+      "path": "tests/verify_native_audit.py",
+      "sha256": "0e557fd5c89f5aa7b3a9edada9442f140b3898fff9a92e8ee8f9877c9743444f"
+    },
+    {
+      "bytes": 12418,
+      "path": "tools/android71.py",
+      "sha256": "68fad8dd845447851516ba46bc7707d6f56cf92eb7efcd5cdd5fede6bf557626"
+    },
+    {
+      "bytes": 3503,
+      "path": "tools/android_push_observer.js",
+      "sha256": "532b808e3246cbba6d4b546c3bbb3b9d7289fed3d524941f2a4e4e6812be5fdf"
+    },
+    {
+      "bytes": 7060,
+      "path": "tools/android_reference.py",
+      "sha256": "dc20ae986110c2b636cd4b6b5271fdc129b02e43cc606c32792d2734ef92c53d"
+    },
+    {
+      "bytes": 24397,
+      "path": "tools/audit_native_compat.py",
+      "sha256": "174f3e8fcdbaf2a8f8bfddce10de1cc0ba39038496e8b318901f3a16ed46eeb5"
+    },
+    {
+      "bytes": 1703,
+      "path": "tools/build_native_fixtures.py",
+      "sha256": "4aa1f98bc46c333d85ab34c78a53280c905599e36c16022c07a076a806fbca2f"
+    },
+    {
+      "bytes": 2311,
+      "path": "tools/build_runtime_fixture.py",
+      "sha256": "ba4f2b14ca867d932d8fc341810fe5419c356965448f48d791720f6e0438cb5e"
+    },
+    {
+      "bytes": 1047,
+      "path": "tools/build_thread_fixture.py",
+      "sha256": "5c406116713d57bfcc7ceb63f2ee119a105a6b6d5787546d11d287e6a6722ebd"
+    },
+    {
+      "bytes": 3262,
+      "path": "tools/dynarmic_probe/DynarmicProbe.java",
+      "sha256": "a8cadf686bc65555fad6b1b0eaa15a28b5a3f00a0280b2a146aaac07b98a4b9b"
+    },
+    {
+      "bytes": 10809,
+      "path": "tools/dynarmic_probe/run_probe.py",
+      "sha256": "1e1fd31614e5bf5061b5fff509910ca2bed61ec4a74614d2a7f1717e9c9a6907"
+    },
+    {
+      "bytes": 2543,
+      "path": "tools/dynarmic_probe/setup.py",
+      "sha256": "ddba09165518253d50c791c735f3a4d38d716683eb689926fd90e6974d446058"
+    },
+    {
+      "bytes": 33347,
+      "path": "tools/export_portlab_sources.py",
+      "sha256": "ee86ec37a2014ea384c134a1169e31f2f2103ade896adce4e6f247d81df6a96c"
+    },
+    {
+      "bytes": 4845,
+      "path": "tools/ghidra/ExportSelectedFunctions.java",
+      "sha256": "348a197a4ee4ed2950f18347c8a4f9bce9330bcdb723af7ebbf2e5da1968dea2"
+    },
+    {
+      "bytes": 1182,
+      "path": "tools/ghidra/selectors.txt",
+      "sha256": "2d9e671bfaed92ce75c65af7dcb1358844ee5da554e8aaa97a07c86f10795c04"
+    },
+    {
+      "bytes": 2954,
+      "path": "tools/inspect_jni_startup.py",
+      "sha256": "5f65bffbf7cffe6551adce0032653f6a982428a7da759b425487dfc9cf5aa8ee"
+    },
+    {
+      "bytes": 2542,
+      "path": "tools/observe_android_push.py",
+      "sha256": "fbe70bddc0c0e121312a58e922ea87ccc9f2af588f63306b54f454c6a709a8f4"
+    },
+    {
+      "bytes": 8967,
+      "path": "tools/portlab/lift.py",
+      "sha256": "17404232da9affd5db7bab10a4c486ff0e974c6173e8ddefcd6c999a2e1f841c"
+    },
+    {
+      "bytes": 145,
+      "path": "tools/portlab/requirements.txt",
+      "sha256": "ced9bc375d70a1315001b4bf8a51daf3fec8afd96fd9b4f67787b9972906424d"
+    },
+    {
+      "bytes": 13169,
+      "path": "tools/portlab/run.py",
+      "sha256": "ccc6400a017a27cc15137cbd6c45d5cc3c8410cf3b3e0e9a5935434cd5e863da"
+    },
+    {
+      "bytes": 4532,
+      "path": "tools/portlab/setup.py",
+      "sha256": "9706f56f9b55f631b5654031af913ff0be3b04bd28dfe210fc6003aa3164fb7b"
+    },
+    {
+      "bytes": 1724,
+      "path": "tools/setup_native_compiler.py",
+      "sha256": "7c1a0c730b5cd1b745d9943bd3660e345a3590c0c97c52f57fad410775c02f61"
+    },
+    {
+      "bytes": 4807,
+      "path": "tools/summarize_android_reference.py",
+      "sha256": "2d750398c8f5a9a74b3b54b520358881f9de7bf0e1c5d8a32cb5ea7dad6cb0f1"
+    },
+    {
+      "bytes": 6192,
+      "path": "tools/summarize_async_startup.py",
+      "sha256": "f0970339fd8bc0415d8af00dcbb87a1e36f0bd54ade71de56b03395440097a9f"
+    },
+    {
+      "bytes": 4404,
+      "path": "tools/summarize_native_startup.py",
+      "sha256": "b12936ec49a3ac28b070b83126c8bea101b69764390d932bc8c5a8bfd67655f4"
+    }
+  ],
+  "license_status": "No project-wide license grant selected",
+  "purpose": "Windows compatibility host, tools and test summaries",
+  "schema_version": 1,
+  "summary_policy": "Only explicitly projected count/status/hash fields; no opaque data copied"
+}

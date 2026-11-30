@@ -1,0 +1,20 @@
+{
+  "kind": "native_abi_summary",
+  "libraries": [
+    {
+      "dynamic_symbol_records": 31320,
+      "eabi_version": 5,
+      "elf_class": 32,
+      "machine": "EM_ARM",
+      "named_import_records": 332,
+      "relocation_count": 49964,
+      "sha256": "c7334f205a3bdf019e72e1e5877819c242cc979677af01bd359b8bc5544ee297"
+    }
+  ],
+  "scan": {
+    "elf_count": 1,
+    "entries": 4727,
+    "files_magic_scanned": 4229,
+    "packages": 3
+  }
+}
