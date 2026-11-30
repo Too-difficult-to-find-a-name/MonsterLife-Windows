@@ -38,10 +38,14 @@ public final class RelocationAudit {
     /** Metadata only: a verified binding is not proof that the interface has been exercised. */
     public Map<String,Object> importBindings(Path inventory) throws IOException {
         Map<String,String> categories=new HashMap<>();
-        var metadata=JsonParser.parseString(Files.readString(inventory)).getAsJsonObject();
-        for(var item:metadata.getAsJsonArray("interfaces")){
-            var row=item.getAsJsonObject();
-            categories.put(row.get("symbol").getAsString(),row.get("category").getAsString());
+        if (Files.notExists(inventory)) {
+            StartupTrace.record("import_categories_unavailable", "source", "optional analysis report");
+        } else {
+            var metadata=JsonParser.parseString(Files.readString(inventory)).getAsJsonObject();
+            for(var item:metadata.getAsJsonArray("interfaces")){
+                var row=item.getAsJsonObject();
+                categories.put(row.get("symbol").getAsString(),row.get("category").getAsString());
+            }
         }
         List<Map<String,Object>> imports=new ArrayList<>();
         for(int[] section:sections)if(section[1]==11){

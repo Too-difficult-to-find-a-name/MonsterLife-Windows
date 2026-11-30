@@ -16,6 +16,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_FILES = (
     'LICENSE', '.gitattributes', '.github/workflows/source-checks.yml', 'docs/THIRD_PARTY.md',
+    'tools/windows-player/Player.cs', 'tools/windows-player/build.py', 'tools/windows-player/runtime-lock.json',
     'Start Monster Life Test.cmd',
     'tools/portlab/lift.py', 'tools/portlab/run.py', 'tools/portlab/setup.py',
     'tools/portlab/requirements.txt',
@@ -152,7 +153,13 @@ The desktop test build reaches the island, monster care, local saves and the ori
 
 Use the mouse to tap and drag, **Space** to shake, and **Esc** to go back. In Social, Fern has all seven monsters mentioned by name in the social quests. Choose **Visit Random**, then **Next** to visit additional keepers. Each keeper accepts one like. Wait until the matching quest is active if you want the vote to count.
 
-## Run on Windows x64
+## Download and play
+
+[Download the Windows x64 player](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/releases/latest/download/MonsterLife-Windows-x64.exe) and double-click it. On first launch, select the folder containing your matching APK and OBB files. If the files are beside the EXE, it imports them automatically. The launcher fetches and verifies Java, the graphics runtime and its Java libraries once (about 445 MiB). Later starts work offline. Java, Maven, Python and the Android emulator do not need to be installed to play.
+
+Game data and logs live under `%LOCALAPPDATA%/MonsterLife-Windows`. Back up `runtime/native-host/fs` inside that directory with the game closed. For a portable installation, create an empty `PortableData` folder beside the EXE **before** first launch. After setup, you can move the EXE and that folder together. If the source build already has a save, copy its entire `runtime/native-host/fs` into the new profile with both games closed and the destination still empty.
+
+## Build from source on Windows x64
 
 Use Python 3.11 or later, PowerShell and a working Direct3D graphics driver. Run the commands below from the repository root. The desktop host uses the Windows x64 ANGLE libraries from the Android SDK emulator package. The tested package revision was 28.0.25. Copy its `lib64/gles_angle` directory, including its DLL dependencies, to `runtime/android71/sdk/emulator/lib64/gles_angle`.
 

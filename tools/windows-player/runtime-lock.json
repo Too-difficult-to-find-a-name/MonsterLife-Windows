@@ -1,0 +1,138 @@
+{
+  "jre": {
+    "name": "temurin25-jre.zip",
+    "sha256": "3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25",
+    "url": "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jre_x64_windows_hotspot_25.0.5.1_2.zip"
+  },
+  "javaHash": "d412ea875f8d8441db42c15dfacb52d95e76ceaee72d58f4ef81c7a9e5836707",
+  "jreDirectory": "jdk-25.0.5.1+2-jre",
+  "graphics": {
+    "name": "emulator-windows-5395263.zip",
+    "url": "https://dl.google.com/android/repository/emulator-windows-5395263.zip",
+    "sha256": "842b8efa903dc0f5816a7aedd57f8dcb32f233c794129c1c809a1ecfc40775cf"
+  },
+  "dlls": [
+    {
+      "name": "d3dcompiler_47.dll",
+      "sha256": "36f282098f97795d74b9cdeae038524fd443794fda83e027436faae853e6bfc2"
+    },
+    {
+      "name": "libEGL.dll",
+      "sha256": "37260b4a5294ce2978a22eed661e8eca09493fb0c9778f328bb76bf54fbca066"
+    },
+    {
+      "name": "libGLESv2.dll",
+      "sha256": "b1743ca3fba23e999a43a23f16b7268c7e041dbe963a2d47273901e190cf5d8d"
+    }
+  ],
+  "jars": [
+    {
+      "name": "unidbg-android-0.9.9.jar",
+      "sha256": "ce52ddda7772ac79adb4606dbaf0a65c53c41af96e73299a98eadec608f270fc",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/unidbg-android/0.9.9/unidbg-android-0.9.9.jar"
+    },
+    {
+      "name": "unidbg-api-0.9.9.jar",
+      "sha256": "422a2d93c4f22de8436867415fc34bdacbdc62de351b828a0672651344c46efe",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/unidbg-api/0.9.9/unidbg-api-0.9.9.jar"
+    },
+    {
+      "name": "unicorn-1.0.15.jar",
+      "sha256": "7fbce2a0decf475b75b355cf33301349bf7c88f31cd93c7922e9dbbed3debf23",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/unicorn/1.0.15/unicorn-1.0.15.jar"
+    },
+    {
+      "name": "native-lib-loader-2.3.5.jar",
+      "sha256": "7db19cf3e9cfe993e725e82cd9593a8f3e2d340ed3047c98d5c54370571c759d",
+      "url": "https://repo.maven.apache.org/maven2/org/scijava/native-lib-loader/2.3.5/native-lib-loader-2.3.5.jar"
+    },
+    {
+      "name": "capstone-3.1.8.jar",
+      "sha256": "920e5fd1d514f146891a82cfbbfb33ef20cfca746ddcd1a6e2b54fff2a2e53dc",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/capstone/3.1.8/capstone-3.1.8.jar"
+    },
+    {
+      "name": "jna-5.10.0.jar",
+      "sha256": "e335c10679f743207d822c5f7948e930319835492575a9dba6b94f8a3b96fcc8",
+      "url": "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.10.0/jna-5.10.0.jar"
+    },
+    {
+      "name": "keystone-0.9.7.jar",
+      "sha256": "3db2ee22fa5b3a70800bc5dfb515acf6bcb62888be0da43c311ff8304411558b",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/keystone/0.9.7/keystone-0.9.7.jar"
+    },
+    {
+      "name": "commons-codec-1.21.0.jar",
+      "sha256": "4da851cb6abfb98bfe9eb77c5e5fc47f5414fa28b94e21b7fd9a646705dc167f",
+      "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.21.0/commons-codec-1.21.0.jar"
+    },
+    {
+      "name": "commons-collections4-4.5.0.jar",
+      "sha256": "00f93263c267be201b8ae521b44a7137271b16688435340bf629db1bac0a5845",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-collections4/4.5.0/commons-collections4-4.5.0.jar"
+    },
+    {
+      "name": "commons-io-2.21.0.jar",
+      "sha256": "7d643a2afea8b058b762aa6fb90e5b256f6c729739f8b3784c3370ddc609e88d",
+      "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.21.0/commons-io-2.21.0.jar"
+    },
+    {
+      "name": "fastjson-1.2.83.jar",
+      "sha256": "641a4d65ab32fbfdccd9c718e3f83ebc4caabdb5e4fe5b3d51527c5fe692631d",
+      "url": "https://repo.maven.apache.org/maven2/com/alibaba/fastjson/1.2.83/fastjson-1.2.83.jar"
+    },
+    {
+      "name": "demumble-1.0.4.jar",
+      "sha256": "2351bff06a0a494734924f4fa2e7084c0699d7e959a0be6e85e7d9ee17ae6eb6",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/demumble/1.0.4/demumble-1.0.4.jar"
+    },
+    {
+      "name": "apk-parser-2.6.10.jar",
+      "sha256": "4e07ef65005c0d7e7149f6e903828fdaa031f542ad3956f0d827197a5ccac640",
+      "url": "https://repo.maven.apache.org/maven2/net/dongliu/apk-parser/2.6.10/apk-parser-2.6.10.jar"
+    },
+    {
+      "name": "slf4j-api-2.0.16.jar",
+      "sha256": "a12578dde1ba00bd9b816d388a0b879928d00bab3c83c240f7013bf4196c579a",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar"
+    },
+    {
+      "name": "unidbg-dynarmic-0.9.9.jar",
+      "sha256": "d1decada24040ae543c7cd1182c87433b4a8e9700162e7129f18937b4f3edbb9",
+      "url": "https://repo.maven.apache.org/maven2/com/github/zhkl0228/unidbg-dynarmic/0.9.9/unidbg-dynarmic-0.9.9.jar"
+    },
+    {
+      "name": "gson-2.13.2.jar",
+      "sha256": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0",
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar"
+    },
+    {
+      "name": "error_prone_annotations-2.41.0.jar",
+      "sha256": "a56e782b5b50811ac204073a355a21d915a2107fce13ec711331ad036f660fcc",
+      "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar"
+    },
+    {
+      "name": "slf4j-simple-2.0.16.jar",
+      "sha256": "effc32018658bea09d1e08c7d1060ccad46c086960f583d07dd7ffe9c1172a47",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/2.0.16/slf4j-simple-2.0.16.jar"
+    }
+  ],
+  "packages": [
+    {
+      "name": "Monster_Life_v1.1.5-Mod.agmod.org.apk",
+      "sha256": "a2d5bf2d61c944c448fd012e94a2f6c16957ef89a52c14f2d1b2a4c07d0f5c72",
+      "size": 13513421
+    },
+    {
+      "name": "main.111.com.gameloft.android.ANMP.GloftMKHM.obb",
+      "sha256": "d11c2ed3512496a0ba7e4cb961aa6032d86b162aeb1f465b8073ec3b20d6c1dc",
+      "size": 108764324
+    },
+    {
+      "name": "patch.1159.com.gameloft.android.ANMP.GloftMKHM.obb",
+      "sha256": "35ce584e9e6e659702bcc91f39bcea7d91a9ed02b918572b6c575710575bdddf",
+      "size": 29581042
+    }
+  ],
+  "armSha256": "c7334f205a3bdf019e72e1e5877819c242cc979677af01bd359b8bc5544ee297"
+}

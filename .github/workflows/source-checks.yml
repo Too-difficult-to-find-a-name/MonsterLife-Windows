@@ -24,3 +24,7 @@ jobs:
           java-version: '21'
       - name: Compile the host and run game-independent tests
         run: mvn -B -f native-host/pom.xml "-Dtest=GameInputTest,LocalRanchRosterTest,LocalRanchSpeciesTest" test
+      - name: Compile the standalone Windows player
+        shell: pwsh
+        run: |
+          python tools/windows-player/build.py --jdk $env:JAVA_HOME --m2 "$env:USERPROFILE/.m2/repository" --output "$env:RUNNER_TEMP/MonsterLife-Windows-x64.exe"

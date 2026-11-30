@@ -153,9 +153,10 @@ public final class NativeHost {
                     stage="game_startup";
                     if(interactive)desktopWindow=new DesktopGameWindow(graphics);
                     GraphicsHost captureHost=graphics;
-                    int frameBudget=interactive?100000:Integer.getInteger("monsterlife.frameBudget",1800);
+                    int frameBudget=interactive ? Integer.getInteger("monsterlife.windowTestFrames", Integer.MAX_VALUE-1)
+                        : Integer.getInteger("monsterlife.frameBudget",1800);
                     long timeBudget=interactive?0:Long.getLong("monsterlife.runMillis",30000L);
-                    if(frameBudget<=0||frameBudget>100000||(!interactive&&(timeBudget<=0||timeBudget>300000)))throw new IllegalArgumentException("Invalid render budget");
+                    if(frameBudget<=0||frameBudget==Integer.MAX_VALUE||(!interactive&&(frameBudget>100000||timeBudget<=0||timeBudget>300000)))throw new IllegalArgumentException("Invalid render budget");
                     PerformanceSampler performance=new PerformanceSampler();
                     DesktopGameWindow liveWindow=desktopWindow;
                     LocalRanchSession localRanch=Boolean.getBoolean("monsterlife.localRanchFriend")

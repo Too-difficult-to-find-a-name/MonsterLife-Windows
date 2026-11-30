@@ -7,9 +7,9 @@
       "sha256": "a79691a93b46e49ce460c26ef22afcc03d6eca1e63bf2edbc20e96159510f6c9"
     },
     {
-      "bytes": 1033,
+      "bytes": 1283,
       "path": ".github/workflows/source-checks.yml",
-      "sha256": "493d617acbd9393b34f90a770edf6476df4e01577ce697b60c707308bb1c5dd9"
+      "sha256": "8867408c3265a6c6d76591f5e184b785ed531c9fe72381846e1d8a6dd94bcf39"
     },
     {
       "bytes": 175,
@@ -22,9 +22,9 @@
       "sha256": "8a7eecf562c987c725362daeb8964d87647365c89d92fb11a184fbf6eda0d2d6"
     },
     {
-      "bytes": 3746,
+      "bytes": 4789,
       "path": "README.md",
-      "sha256": "88a9656921c53613ae9098781b4a4ae67ae08712166a274e4c4b7b37fc98398b"
+      "sha256": "68184de5de9c5e8e835fff07b6a9f984b39de8d3a3016aa02ab8c33a04715c1b"
     },
     {
       "bytes": 335,
@@ -122,9 +122,9 @@
       "sha256": "5040d620af46ee6aa036c9c6acc24c3d9640e339ae77c2c8019915653bd1b3ef"
     },
     {
-      "bytes": 17749,
+      "bytes": 18448,
       "path": "docs/PROJECT_STATUS.md",
-      "sha256": "6b3876f90111563e278e90855aa9b4a014bd68b33a8783367296b6307d03bf24"
+      "sha256": "8e829281821e9019b6d9079841eb36dd26617585d1dec00f4e05e0d834f69480"
     },
     {
       "bytes": 8763,
@@ -367,9 +367,9 @@
       "sha256": "6988b6eb33a90393b4f3cc6bb510b5bc30501cd3a8ec03e34920a2d1b98605e1"
     },
     {
-      "bytes": 21475,
+      "bytes": 21600,
       "path": "native-host/src/main/java/monsterlife/NativeHost.java",
-      "sha256": "cdf0189c88849ed92705835fbf7695d982ea6b03e4d662807067f67ca5d11135"
+      "sha256": "3062b8cd9233ab28f8792c654768acb4da123082c71a9b7f9a7851349069c528"
     },
     {
       "bytes": 2098,
@@ -397,9 +397,9 @@
       "sha256": "0b9c53cfb070bb2faf939b3d6adc3bb8bbd729b44563a8490c2bb01cb3164052"
     },
     {
-      "bytes": 7609,
+      "bytes": 7802,
       "path": "native-host/src/main/java/monsterlife/RelocationAudit.java",
-      "sha256": "a9af9aa93a9729a7813442f604479969a86350627461662d8dab64517c139fc2"
+      "sha256": "1011952bc6a33b27870e2535cc350023716891f08ca7a3b5107341a8b00c9e5d"
     },
     {
       "bytes": 3455,
@@ -732,9 +732,9 @@
       "sha256": "ddba09165518253d50c791c735f3a4d38d716683eb689926fd90e6974d446058"
     },
     {
-      "bytes": 33569,
+      "bytes": 34725,
       "path": "tools/export_portlab_sources.py",
-      "sha256": "5f7b66b8028fa3d1bdee85ada395afe077f29b8d4ae58fd105687ce540fc8fa8"
+      "sha256": "0b78dcca2d067e1dbfa248dc4e60e21e04fd45be18aea861753bd43340b6366a"
     },
     {
       "bytes": 4845,
@@ -795,6 +795,21 @@
       "bytes": 4404,
       "path": "tools/summarize_native_startup.py",
       "sha256": "b12936ec49a3ac28b070b83126c8bea101b69764390d932bc8c5a8bfd67655f4"
+    },
+    {
+      "bytes": 11734,
+      "path": "tools/windows-player/Player.cs",
+      "sha256": "7e65aa456ad5ba2a3f7b3ccf73b0634c77127f61e4b0123f3d97985f4e81bef3"
+    },
+    {
+      "bytes": 2816,
+      "path": "tools/windows-player/build.py",
+      "sha256": "f409da012a38440564eb2c9444b884e660b50e87e3c0953efbbf39cbb76c0cb2"
+    },
+    {
+      "bytes": 6136,
+      "path": "tools/windows-player/runtime-lock.json",
+      "sha256": "a5550e6de0cd5e8ed729dd7e25944b82099eab49847cada241c5c8fa75dbc129"
     }
   ],
   "license_status": "MIT for original project contributions; third-party rights remain with their respective holders",

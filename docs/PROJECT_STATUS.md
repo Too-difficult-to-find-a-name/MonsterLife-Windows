@@ -1,5 +1,11 @@
 # Monster Life Windows Port — Project Status
 
+## Windows player
+
+The x64 launcher embeds the compiled host and a checksum manifest. It imports the three locally supplied game packages, extracts the ARM library and prepares a private runtime. The native relocation verifier reads the loaded ELF directly. The external classification report is optional for the packaged player.
+
+On Windows x64 a fresh profile fetched its dependencies and imported the three matching user files. The isolated player returned 340 frames with 11,880 draw calls. A relocated installation with a copied save opened the original desktop game window and returned 520 frames with 23,621 draw calls. The second launch used its local runtime and opened the original save.
+
 ## Source distribution
 
 The public source archive provides the desktop host and tools. See the repository README for setup using locally supplied game packages. In the full gameplay replay, all three steps of social goal 005 completed in one visit to Alder and the game unlocked goal 006.
