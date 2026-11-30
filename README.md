@@ -33,9 +33,9 @@ Monster Life/
 ~~~
 
 **Game file sources / 游戏文件来源**
-The tested files come from the third-party AGMOD Android 1.1.5 package. AGMOD describes that package in its [release announcement](https://t.me/andoridgames66/6243). We have not verified a Gameloft-authorized download for this exact set. If you already have it, use your own backup. On an old Android installation, look for the two OBBs under `Android/obb/com.gameloft.android.ANMP.GloftMKHM/`. The player checks the contents of all three files by SHA-256.
+The tested files come from the third-party AGMOD Android 1.1.5 package. AGMOD describes that package in its [release announcement](https://t.me/andoridgames66/6243). We have not verified a Gameloft-authorized download for this exact set. If you already have it, use your own backup. If the game data is still on your old Android phone, open its Files app and browse to **Internal storage → Android → obb → com.gameloft.android.ANMP.GloftMKHM**. This is a folder on the phone. Copy the two `.obb` files from there to the Windows folder shown above. The player checks the contents of all three files by SHA-256.
 
-实测文件来自 AGMOD 的 Android 1.1.5 修改版，来源见上方第三方发布说明。目前尚未核实到 Gameloft 授权提供这套文件的下载地址。已有该版本的玩家可以使用自己的备份；两个 OBB 也可以在旧设备的上述目录中查找。如果导入失败，请核对文件内容，同样标有 1.1.5 的其他 APK 也可能与此版本不同。
+实测文件来自 AGMOD 的 Android 1.1.5 修改版，来源见上方第三方发布说明。目前尚未核实到 Gameloft 授权提供这套文件的下载地址。如果旧安卓手机还保留着游戏数据，打开手机的「文件管理」，依次点 **内部存储 → Android → obb → com.gameloft.android.ANMP.GloftMKHM**。这是手机里的文件夹。把里面的两个 `.obb` 文件复制到电脑上，与 EXE 和 APK 放在一起即可。如果导入失败，请核对文件内容，同样标有 1.1.5 的其他 APK 也可能与此版本不同。
 
 Game data and logs live under `%LOCALAPPDATA%/MonsterLife-Windows`. Back up `runtime/native-host/fs` inside that directory with the game closed. For a portable installation, create an empty `PortableData` folder beside the EXE **before** first launch. After setup, you can move the EXE and that folder together. If the source build already has a save, copy its entire `runtime/native-host/fs` into the new profile with both games closed and the destination still empty.
 
