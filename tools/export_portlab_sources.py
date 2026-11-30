@@ -15,7 +15,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_FILES = (
-    '.gitattributes', '.github/workflows/source-checks.yml', 'docs/THIRD_PARTY.md',
+    'LICENSE', '.gitattributes', '.github/workflows/source-checks.yml', 'docs/THIRD_PARTY.md',
     'Start Monster Life Test.cmd',
     'tools/portlab/lift.py', 'tools/portlab/run.py', 'tools/portlab/setup.py',
     'tools/portlab/requirements.txt',
@@ -186,7 +186,9 @@ The Java host, adapters and tests live in [native-host](native-host). The full l
 - [Native loading and rendering](docs/NATIVE_STARTUP.md)
 - [Dependencies and upstream notices](docs/THIRD_PARTY.md)
 
-Monster Life and its assets belong to their respective owners. This is an independent fan project.
+## License
+
+The original Windows host, adapters and tools are available under the [MIT License](LICENSE). Dependencies keep their upstream licenses. Monster Life and its game assets belong to their respective owners. This is an independent fan project.
 """
 GITIGNORE = """/original/
 /runtime/
@@ -411,7 +413,7 @@ def make_plan(root):
             if path.is_file() and path.relative_to(root).as_posix() not in SOURCE_FILES:
                 excluded.append(path.relative_to(root).as_posix())
     manifest=dict(schema_version=1,purpose='Windows compatibility host, tools and test summaries',
-                  license_status='No project-wide license grant selected',
+                  license_status='MIT for original project contributions; third-party rights remain with their respective holders',
                   files=[dict(path=name,bytes=len(data),sha256=sha(data)) for name,data in sorted(content.items())],
                   summary_policy='Only explicitly projected count/status/hash fields; no opaque data copied',
                   excluded_from_allowlisted_directories_count=len(excluded))

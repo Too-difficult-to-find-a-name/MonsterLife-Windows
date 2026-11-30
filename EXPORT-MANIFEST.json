@@ -17,9 +17,14 @@
       "sha256": "2415a75e3c07b661e40a9f5fb27a89474946280d9ff25dad64813d94c2daba9d"
     },
     {
-      "bytes": 3592,
+      "bytes": 1089,
+      "path": "LICENSE",
+      "sha256": "8a7eecf562c987c725362daeb8964d87647365c89d92fb11a184fbf6eda0d2d6"
+    },
+    {
+      "bytes": 3746,
       "path": "README.md",
-      "sha256": "7959196b8bf3f92e179798d54d3a7250ca18f6e269a54b7ec05a53ac60f2e471"
+      "sha256": "88a9656921c53613ae9098781b4a4ae67ae08712166a274e4c4b7b37fc98398b"
     },
     {
       "bytes": 335,
@@ -727,9 +732,9 @@
       "sha256": "ddba09165518253d50c791c735f3a4d38d716683eb689926fd90e6974d446058"
     },
     {
-      "bytes": 33347,
+      "bytes": 33569,
       "path": "tools/export_portlab_sources.py",
-      "sha256": "ee86ec37a2014ea384c134a1169e31f2f2103ade896adce4e6f247d81df6a96c"
+      "sha256": "5f7b66b8028fa3d1bdee85ada395afe077f29b8d4ae58fd105687ce540fc8fa8"
     },
     {
       "bytes": 4845,
@@ -792,7 +797,7 @@
       "sha256": "b12936ec49a3ac28b070b83126c8bea101b69764390d932bc8c5a8bfd67655f4"
     }
   ],
-  "license_status": "No project-wide license grant selected",
+  "license_status": "MIT for original project contributions; third-party rights remain with their respective holders",
   "purpose": "Windows compatibility host, tools and test summaries",
   "schema_version": 1,
   "summary_policy": "Only explicitly projected count/status/hash fields; no opaque data copied"

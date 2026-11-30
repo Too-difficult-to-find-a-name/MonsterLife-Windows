@@ -42,4 +42,6 @@ The Java host, adapters and tests live in [native-host](native-host). The full l
 - [Native loading and rendering](docs/NATIVE_STARTUP.md)
 - [Dependencies and upstream notices](docs/THIRD_PARTY.md)
 
-Monster Life and its assets belong to their respective owners. This is an independent fan project.
+## License
+
+The original Windows host, adapters and tools are available under the [MIT License](LICENSE). Dependencies keep their upstream licenses. Monster Life and its game assets belong to their respective owners. This is an independent fan project.
