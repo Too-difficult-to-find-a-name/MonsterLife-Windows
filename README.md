@@ -18,6 +18,25 @@ Use the mouse to tap and drag, **Space** to shake, and **Esc** to go back. In So
 
 [Download the Windows x64 player](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/releases/latest/download/MonsterLife-Windows-x64.exe) and double-click it. On first launch, select the folder containing your matching APK and OBB files. If the files are beside the EXE, it imports them automatically. The launcher fetches and verifies Java, the graphics runtime and its Java libraries once (about 445 MiB). Later starts work offline. Java, Maven, Python and the Android emulator do not need to be installed to play.
 
+### Put these four files in one folder / 把这四个文件放在同一层
+
+1. Download **MonsterLife-Windows-x64.exe** from the Release assets. / 在本页或 Release 页的 Assets 中下载 EXE。
+2. If your game backup is a ZIP or 7z archive, extract the outer archive. Copy the APK and both OBB files beside the EXE as shown below. Keep the APK and OBB files intact. / 如果备份是 ZIP 或 7z，解压外层压缩包，把里面的一个 APK 和两个 OBB 放到 EXE 旁边。APK 和 OBB 保持原样。
+3. Double-click the EXE. It imports matching files automatically. If the three files are together elsewhere, select their folder when prompted. / 双击 EXE 即可自动导入。如果三个游戏文件已经在另一个文件夹里，也可以按提示选择那个文件夹。
+
+~~~text
+Monster Life/
+├── MonsterLife-Windows-x64.exe
+├── Monster_Life_v1.1.5-Mod.agmod.org.apk
+├── main.111.com.gameloft.android.ANMP.GloftMKHM.obb
+└── patch.1159.com.gameloft.android.ANMP.GloftMKHM.obb
+~~~
+
+**Game file sources / 游戏文件来源**
+The tested files come from the third-party AGMOD Android 1.1.5 package. AGMOD describes that package in its [release announcement](https://t.me/andoridgames66/6243). We have not verified a Gameloft-authorized download for this exact set. If you already have it, use your own backup. On an old Android installation, look for the two OBBs under `Android/obb/com.gameloft.android.ANMP.GloftMKHM/`. The player checks the contents of all three files by SHA-256.
+
+实测文件来自 AGMOD 的 Android 1.1.5 修改版，来源见上方第三方发布说明。目前尚未核实到 Gameloft 授权提供这套文件的下载地址。已有该版本的玩家可以使用自己的备份；两个 OBB 也可以在旧设备的上述目录中查找。如果导入失败，请核对文件内容，同样标有 1.1.5 的其他 APK 也可能与此版本不同。
+
 Game data and logs live under `%LOCALAPPDATA%/MonsterLife-Windows`. Back up `runtime/native-host/fs` inside that directory with the game closed. For a portable installation, create an empty `PortableData` folder beside the EXE **before** first launch. After setup, you can move the EXE and that folder together. If the source build already has a save, copy its entire `runtime/native-host/fs` into the new profile with both games closed and the destination still empty.
 
 ## Build from source on Windows x64
