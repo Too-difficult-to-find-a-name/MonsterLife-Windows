@@ -147,6 +147,12 @@ README = """# Monster Life for Windows
 
 Play Monster Life offline on Windows x64 using your own matching Android game files. This community preservation project runs the ARMv7 game logic through unidbg and Dynarmic, renders its graphics with ANGLE, and plays PCM audio through the Windows host.
 
+## A note from the fans
+
+We missed raising monsters on our little islands, so we made this free Windows player to help other fans return to theirs. This is a fan project we run for love of the game. Please respect the creators' work. Please don't sell copies of the game or use its files for unlawful purposes. If you hold rights to material published here and believe it infringes your rights, contact us through [GitHub Issues](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/issues). We'll review the report and take down infringing material. Enjoy your time back on the island!
+
+我们一直记得在岛上养怪物的日子，做这个免费的 Windows 版，就是想让喜欢《Monster Life》的人还能回来玩。这是粉丝为爱发电的非盈利项目。请尊重原作者，请勿利用游戏文件牟利或用于违法用途。如有权利人认为本项目发布的内容侵权，请通过 [GitHub Issues](https://github.com/Too-difficult-to-find-a-name/MonsterLife-Windows/issues) 联系我们。我们会核实并下架侵权内容。欢迎回岛，希望大家玩得开心！
+
 ## What works
 
 The desktop test build reaches the island, monster care, local saves and the original quest interface. The offline social mode has six named neighbors and thirty random keepers. Playtests visited all 36 ranches and found 21 monster species. The original game counted visits, likes, and care for a substituted water monster. Full campaign coverage and deployment on a clean Windows installation are still being tested.
